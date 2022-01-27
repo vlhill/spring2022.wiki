@@ -16,7 +16,7 @@ Overall, all the steps and commands that went into accessing the VM will be usef
 
 I ran into issues when resetting my password and through troubleshooting was able to solve them. My main issue was that I did not read the instructions carefully enough and missed the domain switch to cyber. Once I realized this, it was easy to reset the password. Another issue was that the viewportal site was frozen on the loading screen. I reset my browser and it loaded afterward. The only other issue was a formatting problem in which my virtual desktop appeared differently than that of the example so I needed to separately display the IP address in CMD before screenshotting. 
 
-# Creating a Virtual Machine
+# 1/24/2022 - Creating a Virtual Machine
 
 The goal of this lab was to create a virtual machine on the Skiff computers through remote access. I began by following the steps of the previous lab to gain remote access to my assigned workstation in Skiff. In this lab, however, I skipped the initial step of going through the Remote Student VDI as my laptop was already connected to the Champlain network. Once on the Skiff desktop, I launched File Explorer and the X drive. 
 
