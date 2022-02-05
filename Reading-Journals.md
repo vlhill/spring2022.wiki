@@ -45,3 +45,19 @@ Overheating can damage a processor so it is a necessity to keep them cool. Sever
 The most important chips on the motherboard are those working with the processor in close proximity. These are known as the _chipset_.  
 
 This section of the textbook is well explained and easy to understand. The use of analogies, such as fast-food workers, as well as diagrams, makes the concept of processors, memory drives, cooling, chipsets, and what they do clear on a basic level. I was not confused by the majority of these topics. Understanding how each piece of the motherboard functions is important foundational knowledge to continue to build on. Without this, the inner workings of the computer would be murky and confusing, which is a poor base for understanding how systems operate. 
+
+# 02/05/2022 - Chapter 6: Memory 
+
+Memory Overview
+
+The two main types of computer memory are RAM and ROM. _RAM_ stands for random-access memory and _ROM_ stands for read-only memory. The two main categories of RAM are dynamic RAM and static RAM. DRAM is less expensive but not as fast as SRAM, as the 1s and 0s inside DRAM must be refreshed, slowing it down. During this refresh process, the 1s and 0s are rewritten to the memory chip. Both SRAM and DRAM can be found on the motherboard, with a small amount of SRAM present inside the processor and select other locations. Most DRAM is on the actual motherboard. Another name for SRAM is cache memory. It holds data that needs to be accessed often so that it is readily available.  
+
+Planning A Memory Installation: Memory Module Types and Memory Features
+
+
+
+Windows Disk Caching
+
+Monitoring Memory Usage In Windows
+
+Flash Memory
