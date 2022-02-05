@@ -29,3 +29,16 @@ As with the previous lab, the end result will be useful going forward in this cl
 To create a file for this lab, I used Google docs and placed the poem "The Old Astronomer" into it. I then downloaded this file in three formats: Mircosoft Word, Plain Text, and PDF. With these files created, I went to an online [hex editor](https://hexed.it/) and opened the files. The text of "The Old Astronomer" was only visible in the data of one file type, this being plain text. I explored some of the features of the hex editor, including its search bar and data inspector. The search function allows the user to sort by data type depending on what has been entered, ruling out certain types that do not qualify. Using the data inspector, binary values can be adjusted through a series of circles that can be filled in or left empty to create 1 or 0 respectively. Additionally, I examined a .jpg of the Champlain logo as hexadecimal data. Within this code was a message as well as the origins of the image. 
 
 This lab highlights the importance of file types and data at their base levels in hexadecimal. One interesting concept is how the hex editor reads all data the same, regardless of file type, allowing for some files to show more than others in the hexadecimal code. I had no technical issues during this lab so no troubleshooting was necessary. 
+
+# 01/31/2022 - The CPU
+
+The purpose of this lab was to gain a deeper understanding of how a CPU functions. It was done using a [CPU simulator](https://teachsim.files.wordpress.com/2021/06/cpu-os-simulator-7-5-50-msi.zip) that represents the ways a processor moves data, performs arithmetic, comparisons, and more. 
+
+To begin, I installed the CPU simulator on my computer. From here, I followed the set lab exercises to experiment with the various functions available. The first task was creating a program name and base address (100). I entered instructions under the "add new..." tab to move data (the number 5) to a certain register (R00). Executing this instruction resulted in this move. I repeated this with a different value and register, then used the add function to combine the two. Building on this, I created a program that added the numbers and moved the result to its own register. 
+
+The final step was utilizing the compare instruction to compare the two equal numbers in registers R04 and R05, which checked off the SR status flag Z, meaning the two numbers are equal. 
+
+This lab is important in building up foundations and understanding the basics of what a CPU is capable of. It was interesting to see that even at a basic level, programs are capable of a lot and can do many things quickly. 
+
+
+
