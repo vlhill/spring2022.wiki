@@ -50,10 +50,13 @@ This section of the textbook is well explained and easy to understand. The use o
 
 Memory Overview
 
-The two main types of computer memory are RAM and ROM. _RAM_ stands for random-access memory and _ROM_ stands for read-only memory. The two main categories of RAM are dynamic RAM and static RAM. DRAM is less expensive but not as fast as SRAM, as the 1s and 0s inside DRAM must be refreshed, slowing it down. During this refresh process, the 1s and 0s are rewritten to the memory chip. Both SRAM and DRAM can be found on the motherboard, with a small amount of SRAM present inside the processor and select other locations. Most DRAM is on the actual motherboard. Another name for SRAM is cache memory. It holds data that needs to be accessed often so that it is readily available.  
+The two main types of computer memory are RAM and ROM. _RAM_ stands for random-access memory and _ROM_ stands for read-only memory. The two main categories of RAM are dynamic RAM and static RAM. DRAM is less expensive but not as fast as SRAM, as the 1s and 0s inside DRAM must be refreshed, slowing it down. During this refresh process, the 1s and 0s are rewritten to the memory chip. Both SRAM and DRAM can be found on the motherboard, with a small amount of SRAM present inside the processor and select other locations. Most DRAM is on the actual motherboard. Another name for SRAM is cache memory. It holds data that needs to be accessed often so that it is readily available. 
 
 Planning A Memory Installation: Memory Module Types and Memory Features
 
+Many determinations of what a motherboard requires can be found in the documentation of the system. This includes supported features and necessary memory (both quantity and type). There are a variety of memory module types that all vary in function. _Synchronous DRAM_ performs quick burst memory access, synchronizing itself with the CPU clock signal to increase the speed of memory access. _Double data rate_ (DDR) memory is twice as fast as older SDRAM as it sends data on both the rise and fall of the clock signal. DDR2 and DDR3 are improvements on DDR. None are compatible with each other. DDR3 has more efficient power utilization. There is a lower voltage version of DDR3, known as DDR3L. DDR4 is a lower voltage option that's faster than DDR3 models. 
+
+The chipset determines whether or not a motherboard can support faster memory chips. The design of the chipset and motherboard are crucial in determining what type of memory chip is supported. _Parity_ is a method to check the accuracy of data. 
 
 
 Windows Disk Caching
