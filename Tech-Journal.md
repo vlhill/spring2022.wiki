@@ -38,7 +38,7 @@ To begin, I installed the CPU simulator on my computer. From here, I followed th
 
 The final step was utilizing the compare instruction to compare the two equal numbers in registers R04 and R05, which checked off the SR status flag Z, meaning the two numbers are equal. 
 
-This lab is important in building up foundations and understanding the basics of what a CPU is capable of. It was interesting to see that even at a basic level, programs are capable of a lot and can do many things quickly. 
+This lab is important in building up foundations and understanding the basics of what a CPU is capable of. It was interesting to see that even at a basic level, programs are capable of a lot and can do many things quickly. I had no issues of note in this lab so no troubleshooting was necessary. 
 
 
 
