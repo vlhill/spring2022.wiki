@@ -56,10 +56,18 @@ Planning A Memory Installation: Memory Module Types and Memory Features
 
 Many determinations of what a motherboard requires can be found in the documentation of the system. This includes supported features and necessary memory (both quantity and type). There are a variety of memory module types that all vary in function. _Synchronous DRAM_ performs quick burst memory access, synchronizing itself with the CPU clock signal to increase the speed of memory access. _Double data rate_ (DDR) memory is twice as fast as older SDRAM as it sends data on both the rise and fall of the clock signal. DDR2 and DDR3 are improvements on DDR. None are compatible with each other. DDR3 has more efficient power utilization. There is a lower voltage version of DDR3, known as DDR3L. DDR4 is a lower voltage option that's faster than DDR3 models. 
 
-The chipset determines whether or not a motherboard can support faster memory chips. The design of the chipset and motherboard are crucial in determining what type of memory chip is supported. _Parity_ is a method to check the accuracy of data. 
+The chipset determines whether or not a motherboard can support faster memory chips. The design of the chipset and motherboard are crucial in determining what type of memory chip is supported. _Parity_ is a method to check the accuracy of data. Systems that use parity check accuracy by having a designed parity bit that is a 0 when an even number of bits are 1 and becomes 1 when an odd number of bits are 1. This shows if one bit is incorrect. Systems may also use ECC (error correcting code) as a higher-end alternative. The type needed will vary based on the motherboard. 
 
+Unbuffered memory is used in low to medium-powered computers and is faster than buffered or registered memory. Buffered memory is more accurate than unbuffered as it delays all data transfers by one clock tick to check for accuracy. 
 
 Windows Disk Caching
+
+_Virtual memory_ is a way to use hard drive space as if it were RAM. This allows for the running of large applications as well as running many applications simultaneously. Hard drive space adjusts to the needs of the system. _Swap files_ are blocks of hard drive space that can be used like RAM by applications. 
+> ["In Windows 10, access the Start button > Settings > in the Find a setting search textbox, type "performance" > select the Adjust the appearance and performance of Windows link > Advanced tab > Change button. Change the parameters and click the OK button twice."](https://learning-oreilly-com.cobalt.champlain.edu/library/view/complete-comptia-a/9780134393193/ch06.html#ch06lev1sec7)
+
+
+
+
 
 Monitoring Memory Usage In Windows
 
