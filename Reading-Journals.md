@@ -65,10 +65,14 @@ Windows Disk Caching
 _Virtual memory_ is a way to use hard drive space as if it were RAM. This allows for the running of large applications as well as running many applications simultaneously. Hard drive space adjusts to the needs of the system. _Swap files_ are blocks of hard drive space that can be used like RAM by applications. 
 > ["To adjust the virtual memory size, perform the following: In Windows 10, access the Start button > Settings > in the Find a setting search textbox, type "performance" > select the Adjust the appearance and performance of Windows link > Advanced tab > Change button. Change the parameters and click the OK button twice."](https://learning-oreilly-com.cobalt.champlain.edu/library/view/complete-comptia-a/9780134393193/ch06.html#ch06lev1sec7)
 
-
-
-
-
 Monitoring Memory Usage In Windows
 
+In the Windows Task Manager, the Performance tab can be selected to view graphs of the CPU and memory usage. _Total physical memory_ is the amount of RAM installed. The _cached physical memory_ is the number of memory pages that could be added if needed. _Handles_ are the number of resources the system is using. _Threads_ are the number of objects currently executing program instructions inside running processes. _Processes_ are any active executable program. Memory composition is broken down into sections: in use, modified, standby, and free. 
+
 Flash Memory
+
+As a non-volatile, solid-state memory, flash memory can hold data even when the computer is off. It can be found in Pcs, smartphones, tablets, and more. USB flash drives can store up to 256GB of data with current technology. 
+
+Reflection
+
+This chapter was very definition heavy, focusing on many categories and types of memory storage and other pieces of motherboards. It was not an overly complicated chapter, however, I found the method of charts that frame all information as equally important an overwhelming way to take in new information. I think this entry in the reading journal suffers because of it as I have a poor understanding of what is necessary information and what is more inconsequential. It left me a bit muddled in the end. If I needed to reference this, I would likely have to refer back to my notes. 
