@@ -63,7 +63,7 @@ Unbuffered memory is used in low to medium-powered computers and is faster than 
 Windows Disk Caching
 
 _Virtual memory_ is a way to use hard drive space as if it were RAM. This allows for the running of large applications as well as running many applications simultaneously. Hard drive space adjusts to the needs of the system. _Swap files_ are blocks of hard drive space that can be used like RAM by applications. 
-> ["In Windows 10, access the Start button > Settings > in the Find a setting search textbox, type "performance" > select the Adjust the appearance and performance of Windows link > Advanced tab > Change button. Change the parameters and click the OK button twice."](https://learning-oreilly-com.cobalt.champlain.edu/library/view/complete-comptia-a/9780134393193/ch06.html#ch06lev1sec7)
+> ["To adjust the virtual memory size, perform the following: In Windows 10, access the Start button > Settings > in the Find a setting search textbox, type "performance" > select the Adjust the appearance and performance of Windows link > Advanced tab > Change button. Change the parameters and click the OK button twice."](https://learning-oreilly-com.cobalt.champlain.edu/library/view/complete-comptia-a/9780134393193/ch06.html#ch06lev1sec7)
 
 
 
