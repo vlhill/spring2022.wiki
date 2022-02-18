@@ -40,5 +40,17 @@ The final step was utilizing the compare instruction to compare the two equal nu
 
 This lab is important in building up foundations and understanding the basics of what a CPU is capable of. It was interesting to see that even at a basic level, programs are capable of a lot and can do many things quickly. I had no issues of note in this lab so no troubleshooting was necessary. 
 
+# 2/10/2022 - Processes 
+
+
+
+
+
+# 2/14/2022 - Hard Drives (RAID)
+
+
+
+# 2/17/2022 - Partitions 
+
 
 
