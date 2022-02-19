@@ -54,7 +54,9 @@ There were no technical issues in either of these labs. Both labs are necessary 
 
 
 # 2/14/2022 - Hard Drives (RAID)
+The goal of this lab was to gain knowledge about mass storage. RAID (Redundant Array of Independent Disks) has several types. this lab focused on RAID 0, 1, 5, and 10. I utilized a [RAID calculator](http://www.raid-calculator.com/default.aspx) to make calculations of what different sizes of each variety will create. For a variety of different requests for both storage and read/write speeds, I calculated what RAID level, number of drives, and drive capacities would be necessary.  I then answered some research questions on SSDs, hard drives, SAN, and NAS. I additionally learned about fragmentation and defragmentation. 
 
+There were no troubleshooting issues in this lab. It gave me a deeper understanding of how RAID is used and the effect different types have on fault tolerance, storage, and speed. I now understand the benefits of different types. 
 
 
 # 2/17/2022 - Partitions 
