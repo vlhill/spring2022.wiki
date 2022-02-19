@@ -46,6 +46,10 @@ This entry covers two labs: exploring processes and accessing data in memory. In
 
 Digging deeper, I ran the alarm clock program and examined the information this produced. Threads are a part of processes, with one or more associated with each process. It is a basic unit in the operating systems processor time. I examined the threads associated with time.exe and recorded the TID and start address of one thread. Every thread has its own stack (a region of memory where data can be added or removed) and the stack for the thread I looked at was also examined. Additionally, I looked at the process tree for Mircosoft Edge and explored what occurred when different sites were running. 
 
+In the accessing data memory lab, I used volatility to view memory contents. To begin, I downloaded a zip file containing the volatility program and an example memory file. I unzipped and extracted the contents of this file. I opened the command prompt inside the folder. I ran the command dir which opened a list of the files and folders in the directory. From here, I used the volatility tool to extract data using the command "vol.exe  -f xp-laptop-2005-07-04-1430.img pslist". This produced a list of running processes, giving details such as PID and Hnds (Handles). The offset, also included, is the specific area of the memory where the process is located. I recorded a variety of information on the Firefox process. I also ran the "procdump" command which allows for extracting a process from the memory. This is used in investigations. 
+
+There were no technical issues in either of these labs. Both labs are necessary for improving understanding of how to examine and understand processes running on a computer. These skills are important for cybersecurity and digital forensics.  
+
 
 
 
