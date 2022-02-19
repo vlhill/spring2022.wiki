@@ -42,6 +42,9 @@ This lab is important in building up foundations and understanding the basics of
 
 # 2/10/2022 - Processes 
 
+This entry covers two labs: exploring processes and accessing data in memory. In the exploring processes lab, the purpose was to gain a deeper understanding of how threads and processes operate in Windows systems. To begin, I launched the Process Explorer. This was the most important necessity for this lab as it displays all running processes. It displays information including ID number and PID (process ID). 
+
+Digging deeper, I ran the alarm clock program and examined the information this produced. Threads are a part of processes, with one or more associated with each process. It is a basic unit in the operating systems processor time. I examined the threads associated with time.exe and recorded the TID and start address of one thread. Every thread has its own stack (a region of memory where data can be added or removed) and the stack for the thread I looked at was also examined. Additionally, I looked at the process tree for Mircosoft Edge and explored what occurred when different sites were running. 
 
 
 
