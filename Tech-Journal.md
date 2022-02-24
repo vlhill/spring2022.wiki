@@ -61,5 +61,10 @@ There were no troubleshooting issues in this lab. It gave me a deeper understand
 
 # 2/17/2022 - Partitions 
 
+The purpose of this lab is to familiarize students with accessing tools used to set up, examine, and fix drive partitions and file systems. This lab was done on Windows. To begin, I opened the Disk Management program and discovered my laptop has 3 partitions on its drive. After viewing this, I opened a virtual machine for the following section. I opened CMD as an Administrator and ran "DISKPART". Within this tool, I typed "list disk". Throughout this process, I recorded results through snips. List disk listed all physical discs on the virtual computer. I then typed "list volume" which revealed information such as volume, drive letter, file system, and more. 
+
+I typed "uniqueid disk" to find the disk's GUID. _GUID_ stands for Globally Unique IDentifier which is a 128-bit identifying number that is unique to each device. I then tested the tool "chkdsk" which detects issues with the drive. Windows found issues with the drive of the VM, warning that the Volume Bitmap was incorrect. It advised scanning to find problems and repair them. 
+
+Drive repair is an important aspect of cybersecurity so understanding these tools is necessary. Each one serves its own vital purpose in troubleshooting and understanding what you're working with. Without these, a technician would be going in blind and would have more difficulty sourcing the issue. 
 
 
