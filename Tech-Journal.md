@@ -68,3 +68,20 @@ I typed "uniqueid disk" to find the disk's GUID. _GUID_ stands for Globally Uniq
 Drive repair is an important aspect of cybersecurity so understanding these tools is necessary. Each one serves its own vital purpose in troubleshooting and understanding what you're working with. Without these, a technician would be going in blind and would have more difficulty sourcing the issue. 
 
 
+# 02/28/2022 - [Hardware: Selecting Compatible Parts](https://docs.google.com/document/d/1u9qubLLj3PUqCC7ooJ4ejWpPnSJTI3ggY-MR5o3xXss/edit?usp=sharing) 
+
+The major goal of this lab is to improve understanding of components and their specifications to ensure compatibility. In this lab, I researched a list of components for a hypothetical PC build. This included a CPU, RAM, GPU, Secondary Storage, Power Supply, and an Operating System. These pieces were matched to the provided [motherboard](https://us.msi.com/Motherboard/Z590-A-PRO/Specification). For each section, a series of questions mainly focusing on the speficiations of each piece were asked. Information was collected from New Egg and Best Buy which are both sources of PC components. The final PC set up is as follows: 
+**CPU**: Intel Core i5-11600K Core i5 11th Gen Rocket Lake 6-Core
+**RAM**: Neo Forza FAYE SRank 32GB RAM
+**GPU**: PNY - GeForce GT1030 2GB PCI-E 3.0 Graphics Card
+**Secondary Storage**: TB HDD
+**Power Supply**: 750W power supply
+**Operating System**: Windows 11 Home
+
+This lab helped me understand how complicated a PC build can quickly become as each piece must be compatabile with an increasing web of other components that all have their own demands. Even in an imaginary PC, there is so much to take into consideration. This lab contributes to the following lab, bringing me awareness of what to consider when selecting components. 
+
+
+
+
+
+
