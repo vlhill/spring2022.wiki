@@ -91,6 +91,8 @@ The objective of section 3 of this lab was to recreate a Dell computer to save m
 
 In part 4, I created a PC capable of running the Sims 4, which is not an overly demanding game but one I personally enjoy. The computer I created can handle the preferred requirements of this game. It costs just under $1,000 and features many of the same components I used in previous builds. Finally, I reviewed price trends in monitors and graphics cards. I found that monitors appear to be far more consistent in cost while GPUs vary wildly. 
 
+By being able to find compatibility, my understanding of specifications and requirements was improved throughout this lab. I gained knowledge of resources where I can compare parts, find prices, and learn specs for a variety of components which is helpful for both building PCs and broadened computer knowledge.  
+
 
 
 
