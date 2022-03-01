@@ -70,7 +70,7 @@ Drive repair is an important aspect of cybersecurity so understanding these tool
 
 # 02/28/2022 - [Hardware: Selecting Compatible Parts](https://docs.google.com/document/d/1u9qubLLj3PUqCC7ooJ4ejWpPnSJTI3ggY-MR5o3xXss/edit?usp=sharing) 
 
-The major goal of this lab is to improve understanding of components and their specifications to ensure compatibility. In this lab, I researched a list of components for a hypothetical PC build. This included a CPU, RAM, GPU, Secondary Storage, Power Supply, and an Operating System. These pieces were matched to the provided [motherboard](https://us.msi.com/Motherboard/Z590-A-PRO/Specification). For each section, a series of questions mainly focusing on the speficiations of each piece were asked. Information was collected from New Egg and Best Buy which are both sources of PC components. The final PC set up is as follows: 
+The major goal of this lab is to improve understanding of components and their specifications to ensure compatibility. In this lab, I researched a list of components for a hypothetical PC build. This included a CPU, RAM, GPU, Secondary Storage, Power Supply, and an Operating System. These pieces were matched to the provided [motherboard](https://us.msi.com/Motherboard/Z590-A-PRO/Specification). For each section, a series of questions mainly focusing on the specifications of each piece was asked. Information was collected from New Egg and Best Buy which are both sources of PC components. The final PC setup is as follows: 
 **CPU**: Intel Core i5-11600K Core i5 11th Gen Rocket Lake 6-Core
 **RAM**: Neo Forza FAYE SRank 32GB RAM
 **GPU**: PNY - GeForce GT1030 2GB PCI-E 3.0 Graphics Card
@@ -78,9 +78,18 @@ The major goal of this lab is to improve understanding of components and their s
 **Power Supply**: 750W power supply
 **Operating System**: Windows 11 Home
 
-This lab helped me understand how complicated a PC build can quickly become as each piece must be compatabile with an increasing web of other components that all have their own demands. Even in an imaginary PC, there is so much to take into consideration. This lab contributes to the following lab, bringing me awareness of what to consider when selecting components. 
+This lab helped me understand how complicated a PC build can quickly become as each piece must be compatible with an increasing web of other components that all have their own demands. Even in an imaginary PC, there is so much to take into consideration. This lab contributes to the following lab, bringing me an awareness of what to consider when selecting components. 
 
 
+# 03/01/2022 - [System Integration](https://docs.google.com/document/d/15pflDroPyIrYY9zJ_yH1EGl88diGgYqg7nxrF5nXA2M/edit?usp=sharing)
+
+This lab is designed to build on the skills developed in the previous lab allowing for an improved understanding of what makes components compatible. I used the online tool "system builder" from [pcpartpicker](https://pcpartpicker.com/) to confirm compatibility throughout this lab as well as a format in which to produce finished parts lists. The components included in each PC build were the CPU, the CPU cooler, the motherboard, memory, storage, a GPU, a case, the power supply, and an operating system. The first goal was to create a PC capable of running Photoshop Elements, which has lower requirements, for less than $1,000. The final cost of my build was $747.45. The main things I looked at were compatibility with other parts as well as the requirements of Photoshop Elements. things like brand were less important, however, I did opt for cheaper options to stay within budget. I then modified this system so that it would be capable of running Lumion, a rendering software with more demanding requirements. This new build resulted in a price increase of more than $1,000. 
+
+In the next section of this lab, I explored the cost increases that result from changing the RAID used. In this, I found the price increased with the type of RAID, with RAID 0 being the lowest. My numbers were impacted by my choice in drives, however. If I had opted for a more similar and consistent brand and quality level, I think this increase in price would have been more consistent and noticeable. This likely accounts for the decrease in price for RAID 10. My RAID 10 setup actually resulted in a warning about compatibility as there was an improper amount of drive bays. 
+
+The objective of section 3 of this lab was to recreate a Dell computer to save money. The original Dell was $1,509 while my final build was $1,082. My main issue in trying to recreate the Dell system was size. the compact mini case of the original is not something available to an independent build so a compromise was necessary. I went with a mini ITX tower case which was still significantly larger than the original. Other issues in replication involved getting exact specifications to line up in ports as well as in the brand. One thing to note is my build does not include some of the accessories of the original such as a mouse and keyboard. 
+
+In part 4, I created a PC capable of running the Sims 4, which is not an overly demanding game but one I personally enjoy. The computer I created can handle the preferred requirements of this game. It costs just under $1,000 and features many of the same components I used in previous builds. Finally, I reviewed price trends in monitors and graphics cards. I found that monitors appear to be far more consistent in cost while GPUs vary wildly. 
 
 
 
