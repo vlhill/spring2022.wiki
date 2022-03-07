@@ -93,6 +93,9 @@ In part 4, I created a PC capable of running the Sims 4, which is not an overly 
 
 By being able to find compatibility, my understanding of specifications and requirements was improved throughout this lab. I gained knowledge of resources where I can compare parts, find prices, and learn specs for a variety of components which is helpful for both building PCs and broadened computer knowledge.  
 
+# 03/07/2022 - System Administration Tools 
+
+In this lab, I explored the functions of a variety of Windows Sysinternals tools. Using a VM, I began by downloading and unzipping the zip file of Sysinternals tools. After this was done, I opened CMD as an administrator. The first command I ran was `psinfo`. This command produces information on the system such as processor amount and speed. The next tool I ran was `PsList` which displays process information for running programs. Along with this, I ran `PsList /?` which provided information on the PsList program itself. When a hard copy of the information given by PsList is needed, the command `pslist > %userprofile%\desktop\processes.txt` can be used to export the information to a text file on the desktop. This can be used to compare before and afters of running programs. I experimented with this tool by running Excel and comparing the before and after outputs. 
 
 
 
